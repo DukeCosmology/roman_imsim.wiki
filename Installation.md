@@ -1,6 +1,7 @@
 Install the following dependencies
 
 * galsim: https://github.com/GalSim-developers/GalSim
+* mpipool: https://github.com/adrn/mpipool
 * ngmix:  https://github.com/esheldon/ngmix
 * covmatrix: https://github.com/esheldon/covmatrix
 * scipy if using the max like fitter
