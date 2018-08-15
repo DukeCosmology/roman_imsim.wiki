@@ -1,5 +1,5 @@
 # Overview
 The basic call to the script looks like:
-`python simulate.py H158.yaml`
+`python simulate.py sim.yaml <filter name> <dither index>`
 
-The `.yaml` file currently contains some hard-coded paths and files, some of which may not be distributed publicly (yet).  If you have access to ruby (the Ohio Supercomputer Center), the paths should work, except you should change the output directory to one to which you have write permissions.
+The `.yaml` file currently contains some hard-coded paths and files, some of which may not be distributed publicly (yet).  If you have access to ruby (the Ohio Supercomputer Center), the paths should work, except you should change the output directory to one to which you have write permissions. Otherwise, contact @matroxel for things.
