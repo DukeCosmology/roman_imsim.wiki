@@ -1,4 +1,6 @@
-Install the following dependencies
+The dependencies are represented in setup.py now, but I haven't tested that you can actually install it without issues using setup.py.
+
+Previous list (will remove later):
 
 * galsim: https://github.com/GalSim-developers/GalSim
 * mpipool: https://github.com/adrn/mpipool
