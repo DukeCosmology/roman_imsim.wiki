@@ -4,3 +4,7 @@ This repository contains a collection of scripts and configuration files based o
 
 ## Basic short example
 Producing a quick run of simulated galaxies [[ basic example ]]
+
+## Required input data
+
+The image simulation requires various input data or distributions that govern how objects appear in the simulation. These are described here: [[ input data ]]
